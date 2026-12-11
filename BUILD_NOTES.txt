@@ -1,0 +1,12 @@
+NOVA MCBE Android project — version 1.1.0
+
+The supplied C logo is installed as the app icon, without the "Open ring" caption.
+Compatibility label: Bedrock 26.60+ (including 26.70; often referred to as 1.26.60+ internally).
+
+To build: open this folder in Android Studio, sync Gradle, install SDK Platform 36 if prompted, then Build > Build APK(s).
+Debug output: app/build/outputs/apk/debug/app-debug.apk
+
+This runtime had no Android SDK/build-tools or Gradle executable, so an APK could not be compiled or tested here.
+See README.md for implemented flows and compatibility limits.
+
+Version 1.1.0 adds Force Compatible for Bedrock .mcpack/.mcaddon manifest minimum-engine metadata. It saves a separate patched copy and does not modify the original. It cannot make incompatible scripts, native libraries, or rendering code compatible.
